@@ -1,0 +1,11 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+  "id": "player.gd-coach",
+  "name": "GD Coach",
+  "version": "v1.0.0",
+  "developer": "player",
+  "description": "Choose a coach who reacts while you play.",
+  "dependencies": { "geode.node-ids": ">=v1.23.3" },
+  "resources": { "sprites": ["resources/*.png"] }
+}
